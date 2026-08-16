@@ -1,8 +1,10 @@
-import { Component, OnInit, ChangeDetectorRef, OnChanges } from '@angular/core';
+import { Component, OnInit, ChangeDetectorRef, OnChanges, OnDestroy } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { Admin, ExamMetadata } from '../../services/admin';
 import { ToastrService } from 'ngx-toastr';
+import { AuthBff } from '../../services/auth-bff';
+import { Subscription, interval } from 'rxjs';
 
 @Component({
   selector: 'app-admin-dashboard',
@@ -41,11 +43,13 @@ export class AdminDashboard implements OnInit, OnChanges {
   correctAnswer = 'A'; // Dropdown binds to A, B, C, or D
   explanationText = 'The Mahanadi is the largest river in Odisha and the 6th largest in India.';
   imageUrl = '';
+  private heartbeatSub: Subscription | null = null; // <-- 2. Track the heartbeat
 
   constructor(
     private adminService: Admin,
     private toastr: ToastrService,
     private cdr: ChangeDetectorRef, // <-- Add this line right here
+    private authBff: AuthBff,
   ) {
     // this.loadMetadata();
     //  await this.adminService.getMetadata();
@@ -53,38 +57,47 @@ export class AdminDashboard implements OnInit, OnChanges {
 
   ngOnInit() {
     this.loadMetadata();
+
+    // 4. THE HEARTBEAT: Ping the server every 10 minutes (600,000 milliseconds)
+    // This prevents Render from going to sleep during long exams!
+    this.heartbeatSub = interval(600000).subscribe(() => {
+      this.authBff.pingServer().subscribe(); // Silently pings /api/status in the background
+    });
   }
 
   ngOnChanges() {
     this.loadMetadata();
   }
 
+  ngOnDestroy(): void {
+    if (this.heartbeatSub) this.heartbeatSub.unsubscribe(); // <-- 5. Clean it up
+  }
+
   async loadMetadata() {
     setTimeout(() => {
-    // 2. Ensure loading is true when the call starts
-    this.isLoading = true;
-    this.adminService.getMetadata().subscribe({
-      next: (data) => {
-        this.metadata = data;
-        console.log('Fetched Metadata: ', this.metadata);
-        this.calculateNextTarget();
-        // 3. Turn off the loader once data arrives!
-        this.isLoading = false;
-        this.cdr.detectChanges(); // <-- Forces HTML to hide the spinner!
-      },
-      error: (err) => {
-        console.error('Firebase Error: ', err); // This prints the exact error to F12 just in case
-        this.toastr.error('Failed to load version tracker.');
-        // Turn off the loader even if there is an error so it doesn't spin forever
-        this.isLoading = false;
-        this.cdr.detectChanges(); // <-- Forces HTML to hide the spinner on error too!
-      },
-    });
-  }, 1000); // 1-second delay to simulate loading
+      // 2. Ensure loading is true when the call starts
+      this.isLoading = true;
+      this.adminService.getMetadata().subscribe({
+        next: (data) => {
+          this.metadata = data;
+          console.log('Fetched Metadata: ', this.metadata);
+          this.calculateNextTarget();
+          // 3. Turn off the loader once data arrives!
+          this.isLoading = false;
+          this.cdr.detectChanges(); // <-- Forces HTML to hide the spinner!
+        },
+        error: (err) => {
+          console.error('Firebase Error: ', err); // This prints the exact error to F12 just in case
+          this.toastr.error('Failed to load version tracker.');
+          // Turn off the loader even if there is an error so it doesn't spin forever
+          this.isLoading = false;
+          this.cdr.detectChanges(); // <-- Forces HTML to hide the spinner on error too!
+        },
+      });
+    }, 1000); // 1-second delay to simulate loading
   }
 
   calculateNextTarget() {
-    console.log("aaa",this.metadata);
     if (!this.metadata) return;
 
     // Find the lowest version among the four subjects to keep sets balanced

@@ -3,6 +3,7 @@ import { CommonModule } from '@angular/common';
 import { ExamService } from '../../services/exam.service';
 import { ToastrService } from 'ngx-toastr';
 import { Subscription, interval } from 'rxjs';
+import { AuthBff } from '../../services/auth-bff';
 
 @Component({
   selector: 'app-quiz',
@@ -13,11 +14,13 @@ import { Subscription, interval } from 'rxjs';
 })
 export class QuizComponent implements OnInit, OnDestroy {
   private uiTimerSub: Subscription | null = null;
+  private heartbeatSub: Subscription | null = null; // <-- 2. Track the heartbeat
 
   constructor(
     public examService: ExamService,
     private toastr: ToastrService,
     private cdr: ChangeDetectorRef, // <-- Injected here
+    private authBff: AuthBff, // <-- 3. Inject it
   ) {}
 
   ngOnInit(): void {
@@ -25,12 +28,20 @@ export class QuizComponent implements OnInit, OnDestroy {
     this.uiTimerSub = interval(1000).subscribe(() => {
       this.cdr.detectChanges(); // <-- Forces Angular to repaint the screen every second!
     });
+
+    // 4. THE HEARTBEAT: Ping the server every 10 minutes (600,000 milliseconds)
+    // This prevents Render from going to sleep during long exams!
+    this.heartbeatSub = interval(600000).subscribe(() => {
+      this.authBff.pingServer().subscribe(); // Silently pings /api/status in the background
+    });
   }
 
   ngOnDestroy(): void {
     if (this.uiTimerSub) {
       this.uiTimerSub.unsubscribe();
     }
+
+    if (this.heartbeatSub) this.heartbeatSub.unsubscribe(); // <-- 5. Clean it up
   }
 
   @HostListener('window:beforeunload', ['$event'])
