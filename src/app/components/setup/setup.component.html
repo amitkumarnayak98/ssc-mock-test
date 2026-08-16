@@ -1,0 +1,23 @@
+<div class="home-screen">
+  <div class="header-actions">
+    <button class="logout-btn" (click)="logout()">
+      <i class="fas fa-sign-out-alt"></i> Logout
+    </button>
+  </div>
+  <h1>SSC Mock Exam Portal</h1>
+  <p>Configure your exam settings below to begin.</p>
+  <!-- Add this somewhere near the top of your layout wrapper or card -->
+  <div class="config-panel">
+    <label class="config-label">Select Exam Set:</label>
+    <select [(ngModel)]="setId" class="config-input">
+      <option value="1">Mock Test - Set 1</option>
+      <option value="2">Mock Test - Set 2</option>
+      <option value="3">Mock Test - Set 3</option>
+    </select>
+
+    <label class="config-label">Minutes per Section:</label>
+    <input type="number" [(ngModel)]="timeInput" class="config-input" min="5" max="120" />
+  </div>
+
+  <button class="btn" style="width: 100%" (click)="startExam()">Begin Exam</button>
+</div>

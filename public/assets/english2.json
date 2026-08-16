@@ -1,0 +1,305 @@
+{
+  "title": "English Language",
+  "questions": [
+    {
+      "text": "<div style='background: #f8fafc; padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #e2e8f0; font-size: 1rem; font-weight: normal;'><strong>Read the following passage carefully and answer the questions that follow:</strong><br><br><em>Digital literacy has become an essential skill in modern society. As more services move online, people need basic knowledge of computers, smartphones, internet safety, and digital payments. Digital literacy does not mean only knowing how to use a device; it also includes the ability to search for reliable information, protect personal data, avoid online fraud, and communicate responsibly on digital platforms. In many areas, people now use mobile applications to pay bills, book tickets, attend online classes, consult doctors, and access government services.<br><br>The spread of digital literacy can bring several benefits. It saves time, reduces dependence on physical paperwork, and makes public services more accessible. Students can use digital tools to learn beyond textbooks, while small business owners can reach more customers through online platforms. However, digital literacy must be promoted carefully. People should be trained to identify fake messages, use strong passwords, and avoid sharing sensitive information with unknown persons. Schools, community centres, and local administrations can play an important role by organising training sessions for beginners. If digital literacy reaches every section of society, it can help create a more informed, efficient, and inclusive nation.</em></div>Q.26 What is the central idea of the passage?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) The importance and benefits of digital literacy", "correct": true },
+        { "text": "(B) The need to stop using digital services", "correct": false },
+        { "text": "(C) The disadvantages of online education only", "correct": false },
+        { "text": "(D) The decline of mobile applications", "correct": false }
+      ],
+      "explanation": "The passage explains the importance, benefits, safe use, and wider social impact of digital literacy.[cite: 1]"
+    },
+    {
+      "text": "<div style='background: #f8fafc; padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #e2e8f0; font-size: 1rem; font-weight: normal;'><strong>Read the following passage carefully and answer the questions that follow:</strong><br><br><em>Digital literacy has become an essential skill in modern society. As more services move online, people need basic knowledge of computers, smartphones, internet safety, and digital payments. Digital literacy does not mean only knowing how to use a device; it also includes the ability to search for reliable information, protect personal data, avoid online fraud, and communicate responsibly on digital platforms. In many areas, people now use mobile applications to pay bills, book tickets, attend online classes, consult doctors, and access government services.<br><br>The spread of digital literacy can bring several benefits. It saves time, reduces dependence on physical paperwork, and makes public services more accessible. Students can use digital tools to learn beyond textbooks, while small business owners can reach more customers through online platforms. However, digital literacy must be promoted carefully. People should be trained to identify fake messages, use strong passwords, and avoid sharing sensitive information with unknown persons. Schools, community centres, and local administrations can play an important role by organising training sessions for beginners. If digital literacy reaches every section of society, it can help create a more informed, efficient, and inclusive nation.</em></div>Q.27 According to the passage, what does digital literacy include?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Only the ability to buy expensive devices", "correct": false },
+        { "text": "(B) Only the knowledge of writing by hand", "correct": false },
+        { "text": "(C) The ability to use digital tools safely and responsibly", "correct": true },
+        { "text": "(D) The habit of avoiding all online platforms", "correct": false }
+      ],
+      "explanation": "Digital literacy includes using digital tools safely, finding reliable information, protecting personal data, avoiding fraud, and communicating responsibly online.[cite: 1]"
+    },
+    {
+      "text": "<div style='background: #f8fafc; padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #e2e8f0; font-size: 1rem; font-weight: normal;'><strong>Read the following passage carefully and answer the questions that follow:</strong><br><br><em>Digital literacy has become an essential skill in modern society. As more services move online, people need basic knowledge of computers, smartphones, internet safety, and digital payments. Digital literacy does not mean only knowing how to use a device; it also includes the ability to search for reliable information, protect personal data, avoid online fraud, and communicate responsibly on digital platforms. In many areas, people now use mobile applications to pay bills, book tickets, attend online classes, consult doctors, and access government services.<br><br>The spread of digital literacy can bring several benefits. It saves time, reduces dependence on physical paperwork, and makes public services more accessible. Students can use digital tools to learn beyond textbooks, while small business owners can reach more customers through online platforms. However, digital literacy must be promoted carefully. People should be trained to identify fake messages, use strong passwords, and avoid sharing sensitive information with unknown persons. Schools, community centres, and local administrations can play an important role by organising training sessions for beginners. If digital literacy reaches every section of society, it can help create a more informed, efficient, and inclusive nation.</em></div>Q.28 Which of the following is a benefit of digital literacy mentioned in the passage?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) It increases unnecessary paperwork.", "correct": false },
+        { "text": "(B) It makes public services more accessible.", "correct": true },
+        { "text": "(C) It prevents students from learning.", "correct": false },
+        { "text": "(D) It stops small businesses from growing.", "correct": false }
+      ],
+      "explanation": "The passage states that digital literacy saves time, reduces dependence on physical paperwork, and makes public services more accessible.[cite: 1]"
+    },
+    {
+      "text": "<div style='background: #f8fafc; padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #e2e8f0; font-size: 1rem; font-weight: normal;'><strong>Read the following passage carefully and answer the questions that follow:</strong><br><br><em>Digital literacy has become an essential skill in modern society. As more services move online, people need basic knowledge of computers, smartphones, internet safety, and digital payments. Digital literacy does not mean only knowing how to use a device; it also includes the ability to search for reliable information, protect personal data, avoid online fraud, and communicate responsibly on digital platforms. In many areas, people now use mobile applications to pay bills, book tickets, attend online classes, consult doctors, and access government services.<br><br>The spread of digital literacy can bring several benefits. It saves time, reduces dependence on physical paperwork, and makes public services more accessible. Students can use digital tools to learn beyond textbooks, while small business owners can reach more customers through online platforms. However, digital literacy must be promoted carefully. People should be trained to identify fake messages, use strong passwords, and avoid sharing sensitive information with unknown persons. Schools, community centres, and local administrations can play an important role by organising training sessions for beginners. If digital literacy reaches every section of society, it can help create a more informed, efficient, and inclusive nation.</em></div>Q.29 What should people be trained to do for safe digital use?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Share passwords with unknown persons", "correct": false },
+        { "text": "(B) Believe every message received online", "correct": false },
+        { "text": "(C) Identify fake messages and use strong passwords", "correct": true },
+        { "text": "(D) Avoid all government services", "correct": false }
+      ],
+      "explanation": "The passage specifically says that people should identify fake messages, use strong passwords, and avoid sharing sensitive information with unknown persons.[cite: 1]"
+    },
+    {
+      "text": "<div style='background: #f8fafc; padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #e2e8f0; font-size: 1rem; font-weight: normal;'><strong>Read the following passage carefully and answer the questions that follow:</strong><br><br><em>Digital literacy has become an essential skill in modern society. As more services move online, people need basic knowledge of computers, smartphones, internet safety, and digital payments. Digital literacy does not mean only knowing how to use a device; it also includes the ability to search for reliable information, protect personal data, avoid online fraud, and communicate responsibly on digital platforms. In many areas, people now use mobile applications to pay bills, book tickets, attend online classes, consult doctors, and access government services.<br><br>The spread of digital literacy can bring several benefits. It saves time, reduces dependence on physical paperwork, and makes public services more accessible. Students can use digital tools to learn beyond textbooks, while small business owners can reach more customers through online platforms. However, digital literacy must be promoted carefully. People should be trained to identify fake messages, use strong passwords, and avoid sharing sensitive information with unknown persons. Schools, community centres, and local administrations can play an important role by organising training sessions for beginners. If digital literacy reaches every section of society, it can help create a more informed, efficient, and inclusive nation.</em></div>Q.30 Which of the following can be inferred from the passage?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Digital literacy can support an inclusive and informed society.", "correct": true },
+        { "text": "(B) Digital literacy is useful only for business owners.", "correct": false },
+        { "text": "(C) Online platforms have no connection with education.", "correct": false },
+        { "text": "(D) Community centres cannot help in spreading digital awareness.", "correct": false }
+      ],
+      "explanation": "The passage concludes that widespread digital literacy can help create a more informed, efficient, and inclusive nation.[cite: 1]"
+    },
+    {
+      "text": "Q.31 Fill in the blank with the most appropriate word:<br><br>The officer reached the venue ______ the meeting had already started.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) after", "correct": true },
+        { "text": "(B) before", "correct": false },
+        { "text": "(C) unless", "correct": false },
+        { "text": "(D) although", "correct": false }
+      ],
+      "explanation": "'After' correctly indicates that the officer reached the venue subsequent to the meeting having started.[cite: 1]"
+    },
+    {
+      "text": "Q.32 In the following question, select the correct passive form of the given sentence:<br><br>Please open the main gate.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) You are requested to open the main gate.", "correct": true },
+        { "text": "(B) The main gate is opened by you.", "correct": false },
+        { "text": "(C) The main gate was opened by you.", "correct": false },
+        { "text": "(D) You have opened the main gate.", "correct": false }
+      ],
+      "explanation": "For an imperative sentence beginning with 'Please', the passive form is appropriately expressed as 'You are requested to...'.[cite: 1]"
+    },
+    {
+      "text": "Q.33 In the following question, select the correct active form of the given sentence:<br><br>Let the notice be displayed on the board.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Display the notice on the board.", "correct": true },
+        { "text": "(B) The notice displays on the board.", "correct": false },
+        { "text": "(C) The notice was displayed on the board.", "correct": false },
+        { "text": "(D) Someone is displaying the notice on the board.", "correct": false }
+      ],
+      "explanation": "The active form of the imperative passive construction is 'Display the notice on the board.'[cite: 1]"
+    },
+    {
+      "text": "Q.34 Select the antonym of the word \"Miserable\":",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Unhappy", "correct": false },
+        { "text": "(B) Joyful", "correct": true },
+        { "text": "(C) Distressed", "correct": false },
+        { "text": "(D) Depressed", "correct": false }
+      ],
+      "explanation": "'Joyful' is the antonym of 'miserable'. The other options indicate unhappiness or distress.[cite: 1]"
+    },
+    {
+      "text": "Q.35 Select the synonym of the word \"Tenacious\":",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Persistent", "correct": true },
+        { "text": "(B) Forgetful", "correct": false },
+        { "text": "(C) Nervous", "correct": false },
+        { "text": "(D) Casual", "correct": false }
+      ],
+      "explanation": "'Persistent' is a synonym of 'tenacious', meaning determined and unwilling to give up.[cite: 1]"
+    },
+    {
+      "text": "Q.36 Select the one-word substitution for the given expression:<br><br>A short journey made for pleasure.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Expedition", "correct": false },
+        { "text": "(B) Excursion", "correct": true },
+        { "text": "(C) Migration", "correct": false },
+        { "text": "(D) Voyage", "correct": false }
+      ],
+      "explanation": "'Excursion' means a short journey or trip made for pleasure or leisure.[cite: 1]"
+    },
+    {
+      "text": "Q.37 Identify the correctly spelt word.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Hieght", "correct": false },
+        { "text": "(B) Height", "correct": true },
+        { "text": "(C) Highte", "correct": false },
+        { "text": "(D) Heigth", "correct": false }
+      ],
+      "explanation": "'Height' is the correctly spelt word.[cite: 1]"
+    },
+    {
+      "text": "Q.38 Identify the segment that contains a grammatical error:<br><br>Hardly the training session had begun (1) / when the internet connection failed (2) / in the examination hall. (3) / No Error",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 1", "correct": true },
+        { "text": "(B) 2", "correct": false },
+        { "text": "(C) 3", "correct": false },
+        { "text": "(D) No Error", "correct": false }
+      ],
+      "explanation": "With 'hardly' at the beginning, inversion is required: 'Hardly had the training session begun when...'. Therefore, segment 1 contains the error.[cite: 1]"
+    },
+    {
+      "text": "Q.39 Identify the segment that contains a grammatical error:<br><br>The new guidelines are (1) / so complex that (2) / no trainee can hardly understand them. (3) / No Error",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 1", "correct": false },
+        { "text": "(B) 2", "correct": false },
+        { "text": "(C) 3", "correct": true },
+        { "text": "(D) No Error", "correct": false }
+      ],
+      "explanation": "The expression 'no trainee can hardly understand' contains an inappropriate negative construction. It should be 'no trainee can understand them' or 'trainees can hardly understand them'. Hence, segment 3 contains the error.[cite: 1]"
+    },
+    {
+      "text": "Q.40 Given below are four jumbled sentences. Select the option that gives their correct order.<br><br>A. Students should divide their study hours according to subject difficulty.<br>B. Time management is an important skill for examination preparation.<br>C. They should also keep some time for revision and practice tests.<br>D. This organised approach increases confidence before the examination.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) ABCD", "correct": false },
+        { "text": "(B) ACBD", "correct": false },
+        { "text": "(C) BACD", "correct": true },
+        { "text": "(D) CBAD", "correct": false }
+      ],
+      "explanation": "B introduces the importance of time management. A explains how study hours should be divided, C adds revision and practice, and D gives the resulting benefit. Therefore, the correct order is BACD.[cite: 1]"
+    },
+    {
+      "text": "Q.41 The following sentence has been divided into parts. One of them may contain an error. Select the part that contains the error. If there is no error, select 'No error'.<br><br>It is high time / the authorities take / strict action against illegal parking.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) the authorities take", "correct": true },
+        { "text": "(B) strict action against illegal parking", "correct": false },
+        { "text": "(C) No error", "correct": false },
+        { "text": "(D) It is high time", "correct": false }
+      ],
+      "explanation": "After 'It is high time', the simple past tense is normally used. Therefore, 'the authorities took' is required instead of 'the authorities take'.[cite: 1]"
+    },
+    {
+      "text": "Q.42 Select the most appropriate option that can substitute the underlined segment in the given sentence. If there is no need to substitute it, select 'No substitution required'.<br><br>The candidate would rather wait for the official notice <u>than to believe rumours</u>.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) than believing rumours", "correct": false },
+        { "text": "(B) than believe rumours", "correct": true },
+        { "text": "(C) than believed rumours", "correct": false },
+        { "text": "(D) No substitution required", "correct": false }
+      ],
+      "explanation": "After 'would rather', the base form of the verb is used on both sides of 'than'. Hence, 'would rather wait ... than believe' is correct.[cite: 1]"
+    },
+    {
+      "text": "Q.43 Select the most appropriate option to fill in the blank.<br><br>The manager speaks very ______ during official meetings.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) clear", "correct": false },
+        { "text": "(B) clearly", "correct": true },
+        { "text": "(C) clarity", "correct": false },
+        { "text": "(D) clearing", "correct": false }
+      ],
+      "explanation": "'Speaks' is a verb, so it requires the adverb 'clearly' to describe how the manager speaks.[cite: 1]"
+    },
+    {
+      "text": "Q.44 Select the most appropriate option to fill in the blank.<br><br>The manager speaks very ______ during official meetings.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) clear", "correct": false },
+        { "text": "(B) clearly", "correct": true },
+        { "text": "(C) clarity", "correct": false },
+        { "text": "(D) clearing", "correct": false }
+      ],
+      "explanation": "'Speaks' is a verb, so it requires the adverb 'clearly' to describe how the manager speaks.[cite: 1]"
+    },
+    {
+      "text": "Q.45 Select the most appropriate option to fill in the blank.<br><br>The manager speaks very ______ during official meetings.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) clear", "correct": false },
+        { "text": "(B) clearly", "correct": true },
+        { "text": "(C) clarity", "correct": false },
+        { "text": "(D) clearing", "correct": false }
+      ],
+      "explanation": "'Speaks' is a verb, so it requires the adverb 'clearly' to describe how the manager speaks.[cite: 1]"
+    },
+    {
+      "text": "Q.46 Select the most appropriate option to fill in blank P.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) cleaned", "correct": true },
+        { "text": "(B) clean", "correct": false },
+        { "text": "(C) cleaning", "correct": false },
+        { "text": "(D) cleans", "correct": false }
+      ],
+      "explanation": "The beginning of the passage containing blank P is not visible in the supplied image, so the correct option cannot be reliably determined from the provided source."
+    },
+    {
+      "text": "Q.47 Select the most appropriate option to fill in blank Q.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) ignored", "correct": false },
+        { "text": "(B) advised", "correct": true },
+        { "text": "(C) blamed", "correct": false },
+        { "text": "(D) refused", "correct": false }
+      ],
+      "explanation": "The portion of the passage containing blank Q is not visible in the supplied image, so the correct option cannot be reliably determined from the provided source."
+    },
+    {
+      "text": "Q.48 Select the most appropriate option to fill in blank R.<br><br>A place where students felt (R) ______ to learn beyond their textbooks.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) encouraged", "correct": true },
+        { "text": "(B) careless", "correct": false },
+        { "text": "(C) angry", "correct": false },
+        { "text": "(D) doubtful", "correct": false }
+      ],
+      "explanation": "The phrase 'felt encouraged to learn' is grammatically and contextually appropriate.[cite: 1]"
+    },
+    {
+      "text": "Q.49 Select the most appropriate option to fill in blank S.<br><br>Parents also appreciated the effort, (S) ______ it kept children engaged in a useful activity.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) although", "correct": false },
+        { "text": "(B) because", "correct": true },
+        { "text": "(C) unless", "correct": false },
+        { "text": "(D) but", "correct": false }
+      ],
+      "explanation": "'Because' correctly expresses the reason why the parents appreciated the effort.[cite: 1]"
+    },
+    {
+      "text": "Q.50 Select the most appropriate option to fill in blank T.<br><br>The village council decided (T) ______ more books and organise weekly reading sessions.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) buying", "correct": false },
+        { "text": "(B) bought", "correct": false },
+        { "text": "(C) to buy", "correct": true },
+        { "text": "(D) buys", "correct": false }
+      ],
+      "explanation": "The verb 'decided' is followed by the infinitive 'to buy'. Therefore, 'decided to buy' is correct.[cite: 1]"
+    }
+  ]
+}

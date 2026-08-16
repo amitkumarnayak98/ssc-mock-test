@@ -1,0 +1,184 @@
+<div class="layout-wrapper" style="display: flex">
+  <div class="main-content">
+    <!-- TABS -->
+    <div class="tabs-wrapper">
+      <div class="tabs-wrapper">
+        <div class="tabs">
+          <ng-container *ngFor="let sec of examService.examSections; let i = index">
+            <input
+              type="radio"
+              [id]="'radio-' + i"
+              name="tabs"
+              [checked]="i === examService.currentSectionIdx"
+              [disabled]="!examService.isReviewMode && i !== examService.currentSectionIdx"
+              (change)="examService.isReviewMode && examService.switchSection(i)"
+            />
+
+            <label class="tab" [for]="'radio-' + i">
+              {{ sec.title.split(' ')[0] }}
+              <div class="info-icon">
+                i
+                <div class="info-tooltip">
+                  <div class="tooltip-row">
+                    <span>Attempted:</span> <strong>{{ getAttemptedCount(sec) }}</strong>
+                  </div>
+                  <div class="tooltip-row">
+                    <span>Pending:</span> <strong>{{ getPendingCount(sec) }}</strong>
+                  </div>
+                </div>
+              </div>
+            </label>
+          </ng-container>
+          <span
+            class="glider"
+            [style.transform]="'translateX(' + examService.currentSectionIdx * 100 + '%)'"
+          ></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- HEADER -->
+    <div class="header-controls">
+      <div
+        class="timer-display"
+        *ngIf="!examService.isReviewMode"
+        [class.danger]="activeSection.timeRemaining <= 300"
+      >
+        {{ formattedTime }}
+      </div>
+      <div class="global-status">
+        <span
+          >Q {{ examService.currentQuestionIdx + 1 }} / {{ activeSection.questions.length }}</span
+        >
+      </div>
+      <button
+        class="btn"
+        style="background: var(--success)"
+        *ngIf="!examService.isReviewMode"
+        [disabled]="!isHalfTimePassed"
+        (click)="submitEarly()"
+      >
+        Submit Early
+      </button>
+    </div>
+
+    <!-- QUESTION -->
+    <div class="question-text" [innerHTML]="activeQuestion.text"></div>
+    <div
+      class="instruction"
+      style="color: var(--text-muted); font-style: italic; margin-bottom: 20px"
+    >
+      {{ activeQuestion.instruction }}
+    </div>
+
+    <!-- OPTIONS -->
+    <div class="options-container" style="display: flex; flex-direction: column; gap: 12px">
+      <label
+        *ngFor="let opt of activeQuestion.options; let i = index"
+        style="
+          display: flex;
+          align-items: center;
+          padding: 16px;
+          border: 2px solid var(--border);
+          border-radius: 8px;
+          cursor: pointer;
+          background: #fcfcfc;
+        "
+        [style.opacity]="activeState.submitted || activeSection.locked ? '0.6' : '1'"
+      >
+        <input
+          [type]="activeQuestion.type"
+          [checked]="activeState.selections.includes(i)"
+          [disabled]="activeState.submitted || activeSection.locked"
+          (change)="toggleOption(i, activeQuestion.type)"
+          style="margin-right: 15px; transform: scale(1.2)"
+        />
+
+        <span [innerHTML]="opt.text"></span>
+      </label>
+    </div>
+
+    <!-- FEEDBACK (Review Mode Only) -->
+    <div
+      *ngIf="activeState.submitted"
+      [style.background]="activeState.isCorrect ? 'var(--success-bg)' : 'var(--error-bg)'"
+      [style.color]="activeState.isCorrect ? 'var(--success)' : 'var(--error)'"
+      style="padding: 20px; border-radius: 8px; margin-top: 20px"
+    >
+      <strong>{{ activeState.isCorrect ? 'Correct!' : 'Incorrect.' }}</strong
+      ><br />
+      <span [innerHTML]="activeQuestion.explanation"></span>
+    </div>
+
+    <!-- PREV / NEXT -->
+    <div
+      style="
+        display: flex;
+        justify-content: space-between;
+        margin-top: 30px;
+        border-top: 2px solid var(--border);
+        padding-top: 20px;
+      "
+    >
+      <button
+        class="btn"
+        style="background: #475569"
+        [disabled]="examService.currentQuestionIdx === 0"
+        (click)="examService.currentQuestionIdx = examService.currentQuestionIdx - 1"
+      >
+        &larr; Previous
+      </button>
+      <button
+        class="btn"
+        style="background: #475569"
+        [disabled]="examService.currentQuestionIdx === activeSection.questions.length - 1"
+        (click)="examService.currentQuestionIdx = examService.currentQuestionIdx + 1"
+      >
+        Next &rarr;
+      </button>
+    </div>
+  </div>
+
+  <!-- SIDEBAR TRACKER -->
+  <div class="sidebar">
+    <h3 style="text-align: center; margin-bottom: 20px">Navigator</h3>
+    <div
+      style="display: grid; grid-template-columns: repeat(auto-fill, minmax(40px, 1fr)); gap: 10px"
+    >
+      <div
+        *ngFor="let q of activeSection.questions; let i = index"
+        (click)="examService.currentQuestionIdx = i"
+        style="
+          width: 40px;
+          height: 40px;
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-weight: bold;
+          cursor: pointer;
+          border: 2px solid transparent;
+        "
+        [style.background]="
+          activeSection.userState[i].submitted
+            ? activeSection.userState[i].isCorrect
+              ? 'var(--success)'
+              : 'var(--error)'
+            : activeSection.userState[i].selections.length > 0
+              ? 'var(--primary)'
+              : '#e2e8f0'
+        "
+        [style.color]="
+          activeSection.userState[i].submitted || activeSection.userState[i].selections.length > 0
+            ? 'white'
+            : 'var(--text-muted)'
+        "
+        [style.borderColor]="
+          i === examService.currentQuestionIdx ? 'var(--primary)' : 'transparent'
+        "
+      >
+        {{ i + 1 }}
+      </div>
+    </div>
+  </div>
+</div>

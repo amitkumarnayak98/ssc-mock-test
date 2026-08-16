@@ -1,0 +1,308 @@
+{
+  "title": "General Studies",
+  "questions": [
+    {
+      "text": "Q.76 Which event took place first during the Indian National Movement?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        {
+          "text": "(A) Launch of the Non-Cooperation Movement",
+          "correct": false
+        },
+        { "text": "(B) Formation of the Swaraj Party", "correct": false },
+        { "text": "(C) Passing of the Rowlatt Act", "correct": false },
+        { "text": "(D) The Champaran Satyagraha", "correct": true }
+      ],
+      "explanation": "Champaran Satyagraha took place in 1917, preceding the others.[cite: 1]"
+    },
+    {
+      "text": "Q.77 Under which article is the 'Annual Financial Statement' presented to Parliament?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Article 110", "correct": false },
+        { "text": "(B) Article 112", "correct": true },
+        { "text": "(C) Article 114", "correct": false },
+        { "text": "(D) Article 280", "correct": false }
+      ],
+      "explanation": "Article 112 refers to the Budget as the 'Annual Financial Statement'.[cite: 1]"
+    },
+    {
+      "text": "Q.78 The 'Chail Hill Station' is located in which Indian state?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Uttarakhand", "correct": false },
+        { "text": "(B) Himachal Pradesh", "correct": true },
+        { "text": "(C) Jammu and Kashmir", "correct": false },
+        { "text": "(D) Sikkim", "correct": false }
+      ],
+      "explanation": "Chail is located in the Solan district of Himachal Pradesh.[cite: 1]"
+    },
+    {
+      "text": "Q.79 Situation where imported visible goods value > exported visible goods value?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Trade Surplus", "correct": false },
+        { "text": "(B) Capital Account Deficit", "correct": false },
+        { "text": "(C) Trade Deficit", "correct": true },
+        { "text": "(D) Budget Deficit", "correct": false }
+      ],
+      "explanation": "A Trade Deficit occurs when a country spends more on importing physical goods than exporting.[cite: 1]"
+    },
+    {
+      "text": "Q.80 Common name for 'Sodium Thiosulphate'?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Hypo", "correct": true },
+        { "text": "(B) Baking Soda", "correct": false },
+        { "text": "(C) Bleaching Powder", "correct": false },
+        { "text": "(D) Borax", "correct": false }
+      ],
+      "explanation": "Sodium thiosulphate is commercially known as Hypo, used as a photographic fixer.[cite: 1]"
+    },
+    {
+      "text": "Q.81 Ruler of Delhi Sultanate when Timur invaded in 1398?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Nasiruddin Mahmud Shah Tughlaq", "correct": true },
+        { "text": "(B) Ghiyasuddin Tughlaq II", "correct": false },
+        { "text": "(C) Firoz Shah Tughlaq", "correct": false },
+        { "text": "(D) Khizr Khan", "correct": false }
+      ],
+      "explanation": "Timur invaded during the reign of Nasiruddin Mahmud Shah Tughlaq, the last of the Tughlaq dynasty.[cite: 1]"
+    },
+    {
+      "text": "Q.82 'Eravikulam National Park' is located in which state?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Tamil Nadu", "correct": false },
+        { "text": "(B) Karnataka", "correct": false },
+        { "text": "(C) Kerala", "correct": true },
+        { "text": "(D) Andhra Pradesh", "correct": false }
+      ],
+      "explanation": "It is situated in the Idukki district of Kerala, protecting the Nilgiri Tahr.[cite: 1]"
+    },
+    {
+      "text": "Q.83 Which body conducts elections to Panchayats and Municipalities?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Election Commission of India", "correct": false },
+        { "text": "(B) State Election Commission", "correct": true },
+        { "text": "(C) Delimitation Commission", "correct": false },
+        { "text": "(D) Planning and Development Board", "correct": false }
+      ],
+      "explanation": "Local rural and urban body elections are managed by the State Election Commission.[cite: 1]"
+    },
+    {
+      "text": "Q.84 Part of brain responsible for vital functions like heartbeat?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Cerebrum", "correct": false },
+        { "text": "(B) Cerebellum", "correct": false },
+        { "text": "(C) Medulla Oblongata", "correct": true },
+        { "text": "(D) Thalamus", "correct": false }
+      ],
+      "explanation": "Medulla Oblongata contains vital cardiac and respiratory centers.[cite: 1]"
+    },
+    {
+      "text": "Q.85 'Gol Gumbaz' is the mausoleum of which historical ruler?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Muhammad Adil Shah", "correct": true },
+        { "text": "(B) Ibrahim Adil Shah II", "correct": false },
+        { "text": "(C) Ali Adil Shah", "correct": false },
+        { "text": "(D) Yusuf Adil Shah", "correct": false }
+      ],
+      "explanation": "It serves as the grand tomb of Muhammad Adil Shah in Bijapur, Karnataka.[cite: 1]"
+    },
+    {
+      "text": "Q.86 Maximum period National Emergency can be extended at a time?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 3 Months", "correct": false },
+        { "text": "(B) 6 Months", "correct": true },
+        { "text": "(C) 1 Year", "correct": false },
+        { "text": "(D) 2 Years", "correct": false }
+      ],
+      "explanation": "It can be extended indefinitely for six months at a time with fresh parliamentary approval.[cite: 1]"
+    },
+    {
+      "text": "Q.87 Lines connecting places with equal rainfall?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Isobars", "correct": false },
+        { "text": "(B) Isohyets", "correct": true },
+        { "text": "(C) Isotherms", "correct": false },
+        { "text": "(D) Isobaths", "correct": false }
+      ],
+      "explanation": "Isohyets are lines connecting geographical points with equal precipitation.[cite: 1]"
+    },
+    {
+      "text": "Q.88 'Acid Rain' is caused by reaction of water vapor with which pollutants?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) CO and H", "correct": false },
+        { "text": "(B) Methane and Ozone", "correct": false },
+        { "text": "(C) CO2 and Argon", "correct": false },
+        { "text": "(D) Nitrogen oxides and Sulphur dioxide", "correct": true }
+      ],
+      "explanation": "Triggered by SO2 and NOx emissions reacting with water to form weak acids.[cite: 1]"
+    },
+    {
+      "text": "Q.89 The 'Amery Ice Shelf' is located where?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Greenland", "correct": false },
+        { "text": "(B) Antarctica", "correct": true },
+        { "text": "(C) Arctic Ocean", "correct": false },
+        { "text": "(D) Alaska", "correct": false }
+      ],
+      "explanation": "The Amery Ice Shelf is a prominent ice shelf located in East Antarctica.[cite: 1]"
+    },
+    {
+      "text": "Q.90 Gauss's Law is useful for systems having ____.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Irregular symmetry", "correct": false },
+        { "text": "(B) No symmetry", "correct": false },
+        { "text": "(C) High symmetry", "correct": true },
+        { "text": "(D) Variable charge density", "correct": false }
+      ],
+      "explanation": "It is a practical tool for calculating the electric field in systems with high spatial symmetry.[cite: 1]"
+    },
+    {
+      "text": "Q.91 'Mahalanobis Model' served which Five-Year Plan?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) First", "correct": false },
+        { "text": "(B) Second", "correct": true },
+        { "text": "(C) Third", "correct": false },
+        { "text": "(D) Fifth", "correct": false }
+      ],
+      "explanation": "The Second Five-Year Plan was formulated based on the Mahalanobis economic architecture.[cite: 1]"
+    },
+    {
+      "text": "Q.92 Indian GM who defeated Magnus Carlsen at Norway Chess 2026?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) D. Gukesh", "correct": false },
+        { "text": "(B) Arjun Erigaisi", "correct": false },
+        { "text": "(C) R. Praggnanandhaa", "correct": true },
+        { "text": "(D) Vidit Gujrathi", "correct": false }
+      ],
+      "explanation": "Praggnanandhaa outplayed Carlsen in Round 3 classical match in Norway.[cite: 1]"
+    },
+    {
+      "text": "Q.93 Who decides if a Bill is a 'Money Bill'?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) President", "correct": false },
+        { "text": "(B) Prime Minister", "correct": false },
+        { "text": "(C) Finance Minister", "correct": false },
+        { "text": "(D) Speaker of the Lok Sabha", "correct": true }
+      ],
+      "explanation": "Under Article 110(3), the decision of the Speaker of the Lok Sabha is final.[cite: 1]"
+    },
+    {
+      "text": "Q.94 River interlinking project highlighted by PM Modi?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Par-Tapi-Narmada", "correct": false },
+        { "text": "(B) Godavari-Krishna", "correct": false },
+        { "text": "(C) Ken-Betwa River Linking", "correct": true },
+        { "text": "(D) Damanganga-Pinjal", "correct": false }
+      ],
+      "explanation": "PM Modi highlighted the Ken-Betwa River Inter-linking Project at the PRAGATI meeting.[cite: 1]"
+    },
+    {
+      "text": "Q.95 'Bali Yatra' is held annually in which city?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Puri", "correct": false },
+        { "text": "(B) Bhubaneswar", "correct": false },
+        { "text": "(C) Cuttack", "correct": true },
+        { "text": "(D) Sambalpur", "correct": false }
+      ],
+      "explanation": "Bali Yatra is an open-air festival held in Cuttack, Odisha, on the Mahanadi River banks.[cite: 1]"
+    },
+    {
+      "text": "Q.96 Inverse relationship between inflation and unemployment?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Laffer Curve", "correct": false },
+        { "text": "(B) Phillips Curve", "correct": true },
+        { "text": "(C) Lorenz Curve", "correct": false },
+        { "text": "(D) Kuznets Curve", "correct": false }
+      ],
+      "explanation": "This macroeconomic concept was developed by A.W. Phillips.[cite: 1]"
+    },
+    {
+      "text": "Q.97 Indian runner completing marathons on all 7 continents?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Sunil Robert Vuppula", "correct": true },
+        { "text": "(B) Milind Soman", "correct": false },
+        { "text": "(C) Anil Ambani", "correct": false },
+        { "text": "(D) Harsh Mariwala", "correct": false }
+      ],
+      "explanation": "Vuppula achieved this rare global feat by finishing the Cape Town Marathon.[cite: 1]"
+    },
+    {
+      "text": "Q.98 Where was 35th WMCC meeting held?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) New Delhi", "correct": false },
+        { "text": "(B) Shanghai", "correct": false },
+        { "text": "(C) Beijing, China", "correct": true },
+        { "text": "(D) Guangzhou", "correct": false }
+      ],
+      "explanation": "The 35th WMCC meeting was held on May 27, 2026, in Beijing, China.[cite: 1]"
+    },
+    {
+      "text": "Q.99 Where is the BCCI headquarters located?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) New Delhi", "correct": false },
+        { "text": "(B) Chennai", "correct": false },
+        { "text": "(C) Mumbai", "correct": true },
+        { "text": "(D) Kolkata", "correct": false }
+      ],
+      "explanation": "It is located at the Cricket Centre within the Wankhede Stadium in Mumbai.[cite: 1]"
+    },
+    {
+      "text": "Q.100 Organisation that completed ULPGM-V3 trials?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) HAL", "correct": false },
+        { "text": "(B) DRDO", "correct": true },
+        { "text": "(C) BDL", "correct": false },
+        { "text": "(D) ISRO", "correct": false }
+      ],
+      "explanation": "DRDO successfully completed the trials of the ULPGM-V3 near Kurnool.[cite: 1]"
+    }
+  ]
+}

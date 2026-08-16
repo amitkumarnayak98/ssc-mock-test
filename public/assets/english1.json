@@ -1,0 +1,380 @@
+{
+  "title": "English Language",
+  "questions": [
+    {
+      "text": "<div style='background: #f8fafc; padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #e2e8f0; font-size: 1rem; font-weight: normal;'><strong>Read the passage and answer the following questions:</strong><br><br><em>Urban gardening is becoming popular in many cities as people look for simple ways to live closer to nature. Due to rapid urbanization, open spaces are reducing, and many people live in apartments where traditional gardening is not possible. However, urban gardening allows people to grow plants on balconies, rooftops, terraces, and even windowsills. It helps families grow fresh vegetables, herbs, and flowers in limited spaces. Apart from providing fresh food, gardening also reduces stress and improves mental well-being. Spending time with plants can make people feel calm, active, and connected to the environment. <br><br> Urban gardening also has environmental benefits. Plants help improve air quality, reduce heat, and support small insects such as bees and butterflies. Rooftop gardens can lower the temperature of buildings and reduce the need for excessive cooling. However, successful urban gardening requires proper planning, regular care, suitable containers, good-quality soil, and sufficient sunlight. People must also use water carefully and avoid harmful chemicals. Local communities and schools can promote urban gardening by organizing awareness programmes and practical workshops. If more people adopt this practice, cities can become greener, healthier, and more sustainable. Therefore, urban gardening is not merely a hobby; it is a useful step towards better health and environmental protection.</em></div>Q.26 What is the central idea of the passage?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        {
+          "text": "(A) The importance and benefits of urban gardening",
+          "correct": true
+        },
+        { "text": "(B) The problems of village farming", "correct": false },
+        {
+          "text": "(C) The need to remove plants from cities",
+          "correct": false
+        },
+        {
+          "text": "(D) The harmful effects of fresh vegetables",
+          "correct": false
+        }
+      ],
+      "explanation": "The passage explains how urban gardening helps people grow plants in limited spaces and also highlights its health and environmental benefits.[cite: 1]"
+    },
+    {
+      "text": "<div style='background: #f8fafc; padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #e2e8f0; font-size: 1rem; font-weight: normal;'><strong>Read the passage and answer the following questions:</strong><br><br><em>Urban gardening is becoming popular in many cities as people look for simple ways to live closer to nature. Due to rapid urbanization, open spaces are reducing, and many people live in apartments where traditional gardening is not possible. However, urban gardening allows people to grow plants on balconies, rooftops, terraces, and even windowsills. It helps families grow fresh vegetables, herbs, and flowers in limited spaces. Apart from providing fresh food, gardening also reduces stress and improves mental well-being. Spending time with plants can make people feel calm, active, and connected to the environment. <br><br> Urban gardening also has environmental benefits. Plants help improve air quality, reduce heat, and support small insects such as bees and butterflies. Rooftop gardens can lower the temperature of buildings and reduce the need for excessive cooling. However, successful urban gardening requires proper planning, regular care, suitable containers, good-quality soil, and sufficient sunlight. People must also use water carefully and avoid harmful chemicals. Local communities and schools can promote urban gardening by organizing awareness programmes and practical workshops. If more people adopt this practice, cities can become greener, healthier, and more sustainable. Therefore, urban gardening is not merely a hobby; it is a useful step towards better health and environmental protection.</em></div>Q.27 Where can people practise urban gardening according to the passage?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Only in large agricultural fields", "correct": false },
+        {
+          "text": "(B) On balconies, rooftops, terraces, and windowsills",
+          "correct": true
+        },
+        { "text": "(C) Only inside government parks", "correct": false },
+        { "text": "(D) Only in forests and villages", "correct": false }
+      ],
+      "explanation": "The passage clearly states that people can grow plants on balconies, rooftops, terraces, and even windowsills.[cite: 1]"
+    },
+    {
+      "text": "<div style='background: #f8fafc; padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #e2e8f0; font-size: 1rem; font-weight: normal;'><strong>Read the passage and answer the following questions:</strong><br><br><em>Urban gardening is becoming popular in many cities as people look for simple ways to live closer to nature. Due to rapid urbanization, open spaces are reducing, and many people live in apartments where traditional gardening is not possible. However, urban gardening allows people to grow plants on balconies, rooftops, terraces, and even windowsills. It helps families grow fresh vegetables, herbs, and flowers in limited spaces. Apart from providing fresh food, gardening also reduces stress and improves mental well-being. Spending time with plants can make people feel calm, active, and connected to the environment. <br><br> Urban gardening also has environmental benefits. Plants help improve air quality, reduce heat, and support small insects such as bees and butterflies. Rooftop gardens can lower the temperature of buildings and reduce the need for excessive cooling. However, successful urban gardening requires proper planning, regular care, suitable containers, good-quality soil, and sufficient sunlight. People must also use water carefully and avoid harmful chemicals. Local communities and schools can promote urban gardening by organizing awareness programmes and practical workshops. If more people adopt this practice, cities can become greener, healthier, and more sustainable. Therefore, urban gardening is not merely a hobby; it is a useful step towards better health and environmental protection.</em></div>Q.28 What is one mental health benefit of gardening mentioned in the passage?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) It increases stress.", "correct": false },
+        { "text": "(B) It reduces concentration.", "correct": false },
+        {
+          "text": "(C) It reduces stress and improves mental well-being.",
+          "correct": true
+        },
+        { "text": "(D) It creates fear of nature.", "correct": false }
+      ],
+      "explanation": "The passage mentions that spending time with plants can make people feel calm, active, and connected to the environment, reducing stress.[cite: 1]"
+    },
+    {
+      "text": "<div style='background: #f8fafc; padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #e2e8f0; font-size: 1rem; font-weight: normal;'><strong>Read the passage and answer the following questions:</strong><br><br><em>Urban gardening is becoming popular in many cities as people look for simple ways to live closer to nature. Due to rapid urbanization, open spaces are reducing, and many people live in apartments where traditional gardening is not possible. However, urban gardening allows people to grow plants on balconies, rooftops, terraces, and even windowsills. It helps families grow fresh vegetables, herbs, and flowers in limited spaces. Apart from providing fresh food, gardening also reduces stress and improves mental well-being. Spending time with plants can make people feel calm, active, and connected to the environment. <br><br> Urban gardening also has environmental benefits. Plants help improve air quality, reduce heat, and support small insects such as bees and butterflies. Rooftop gardens can lower the temperature of buildings and reduce the need for excessive cooling. However, successful urban gardening requires proper planning, regular care, suitable containers, good-quality soil, and sufficient sunlight. People must also use water carefully and avoid harmful chemicals. Local communities and schools can promote urban gardening by organizing awareness programmes and practical workshops. If more people adopt this practice, cities can become greener, healthier, and more sustainable. Therefore, urban gardening is not merely a hobby; it is a useful step towards better health and environmental protection.</em></div>Q.29 What is required for successful urban gardening?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Proper planning and regular care", "correct": true },
+        { "text": "(B) Complete absence of sunlight", "correct": false },
+        { "text": "(C) Harmful chemicals only", "correct": false },
+        { "text": "(D) Excessive use of water", "correct": false }
+      ],
+      "explanation": "The passage states that successful urban gardening requires proper planning, regular care, suitable containers, good-quality soil, and sufficient sunlight.[cite: 1]"
+    },
+    {
+      "text": "<div style='background: #f8fafc; padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #e2e8f0; font-size: 1rem; font-weight: normal;'><strong>Read the passage and answer the following questions:</strong><br><br><em>Urban gardening is becoming popular in many cities as people look for simple ways to live closer to nature. Due to rapid urbanization, open spaces are reducing, and many people live in apartments where traditional gardening is not possible. However, urban gardening allows people to grow plants on balconies, rooftops, terraces, and even windowsills. It helps families grow fresh vegetables, herbs, and flowers in limited spaces. Apart from providing fresh food, gardening also reduces stress and improves mental well-being. Spending time with plants can make people feel calm, active, and connected to the environment. <br><br> Urban gardening also has environmental benefits. Plants help improve air quality, reduce heat, and support small insects such as bees and butterflies. Rooftop gardens can lower the temperature of buildings and reduce the need for excessive cooling. However, successful urban gardening requires proper planning, regular care, suitable containers, good-quality soil, and sufficient sunlight. People must also use water carefully and avoid harmful chemicals. Local communities and schools can promote urban gardening by organizing awareness programmes and practical workshops. If more people adopt this practice, cities can become greener, healthier, and more sustainable. Therefore, urban gardening is not merely a hobby; it is a useful step towards better health and environmental protection.</em></div>Q.30 Which of the following can be inferred from the passage?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        {
+          "text": "(A) Urban gardening is only a waste of time.",
+          "correct": false
+        },
+        {
+          "text": "(B) Urban gardening can make cities greener and healthier.",
+          "correct": true
+        },
+        {
+          "text": "(C) Plants have no role in improving the environment.",
+          "correct": false
+        },
+        {
+          "text": "(D) City people cannot grow plants in small spaces.",
+          "correct": false
+        }
+      ],
+      "explanation": "The passage suggests that if more people adopt urban gardening, cities can become greener, healthier, and more sustainable.[cite: 1]"
+    },
+    {
+      "text": "Q.31 Fill in the blank with the most appropriate word:<br>She is good ______ solving difficult problems.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) in", "correct": false },
+        { "text": "(B) at", "correct": true },
+        { "text": "(C) on", "correct": false },
+        { "text": "(D) for", "correct": false }
+      ],
+      "explanation": "The correct preposition after 'good' is 'at'. Hence, 'good at solving' is correct.[cite: 1]"
+    },
+    {
+      "text": "Q.32 Select the correct active form of the given sentence:<br>He was made to rewrite the report by the editor.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        {
+          "text": "(A) The editor made him to rewrite the report.",
+          "correct": false
+        },
+        {
+          "text": "(B) The editor made him rewriting the report.",
+          "correct": false
+        },
+        {
+          "text": "(C) The editor made him rewrite the report.",
+          "correct": true
+        },
+        {
+          "text": "(D) The editor was making him rewrite the report.",
+          "correct": false
+        }
+      ],
+      "explanation": "In active voice, 'to' is removed after 'made'. Hence, 'made him rewrite' is correct.[cite: 1]"
+    },
+    {
+      "text": "Q.33 Select the correct passive form of the given sentence:<br>The team will have completed the project by Monday.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        {
+          "text": "(A) The project will complete by the team by Monday.",
+          "correct": false
+        },
+        {
+          "text": "(B) The project will be completed by the team by Monday.",
+          "correct": false
+        },
+        {
+          "text": "(C) The project will have completed by the team by Monday.",
+          "correct": false
+        },
+        {
+          "text": "(D) The project will have been completed by the team by Monday.",
+          "correct": true
+        }
+      ],
+      "explanation": "'will have completed' changes into 'will have been completed'.[cite: 1]"
+    },
+    {
+      "text": "Q.34 Select the antonym of the word \"Impeccable\":",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Perfect", "correct": false },
+        { "text": "(B) Faultless", "correct": false },
+        { "text": "(C) Flawed", "correct": true },
+        { "text": "(D) Excellent", "correct": false }
+      ],
+      "explanation": "'Flawed' is the correct antonym. Perfect, faultless, and excellent are similar in meaning to 'impeccable'.[cite: 1]"
+    },
+    {
+      "text": "Q.35 Select the synonym of the word \"Vehement\":",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Mild", "correct": false },
+        { "text": "(B) Forceful", "correct": true },
+        { "text": "(C) Weak", "correct": false },
+        { "text": "(D) Calm", "correct": false }
+      ],
+      "explanation": "'Forceful' is the correct synonym. Mild, weak, and calm are opposite or unrelated meanings.[cite: 1]"
+    },
+    {
+      "text": "Q.36 Select the one word for the given expression:<br>The study of the origin of words.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Phonetics", "correct": false },
+        { "text": "(B) Etymology", "correct": true },
+        { "text": "(C) Syntax", "correct": false },
+        { "text": "(D) Semantics", "correct": false }
+      ],
+      "explanation": "Etymology is the study of word origins. Phonetics is speech sounds, Syntax is sentence structure, and Semantics is meaning.[cite: 1]"
+    },
+    {
+      "text": "Q.37 Identify the correctly spelt word.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Mischievous", "correct": true },
+        { "text": "(B) Mischievious", "correct": false },
+        { "text": "(C) Mischevious", "correct": false },
+        { "text": "(D) Mischivous", "correct": false }
+      ],
+      "explanation": "'Mischievous' is often misspelt, but the correct form is 'mischievous'.[cite: 1]"
+    },
+    {
+      "text": "Q.38 Identify the segment that contains a grammatical error:<br>He is looking forward (1) / to meet (2) / his old friends. (3) / No Error",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 1", "correct": false },
+        { "text": "(B) 2", "correct": true },
+        { "text": "(C) 3", "correct": false },
+        { "text": "(D) No Error", "correct": false }
+      ],
+      "explanation": "In the phrase 'look forward to', the word 'to' is a preposition. Therefore, it is followed by a gerund ('meeting'), not the base form of the verb.[cite: 1]"
+    },
+    {
+      "text": "Q.39 Identify the segment that contains a grammatical error:<br>The number of applicants (1) / are increasing (2) / every year. (3) / No Error",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 1", "correct": false },
+        { "text": "(B) 2", "correct": true },
+        { "text": "(C) 3", "correct": false },
+        { "text": "(D) No Error", "correct": false }
+      ],
+      "explanation": "'The number of' takes a singular verb. Therefore, 'are increasing' should be changed to 'is increasing'.[cite: 1]"
+    },
+    {
+      "text": "Q.40 Given below are four jumbled sentences. Select the option that gives their correct order.<br>A. Using a planner helps students organise their daily tasks.<br>B. They can write down homework, tests and important dates.<br>C. This prevents them from forgetting important work.<br>D. As a result, they manage their time more effectively.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) ACDB", "correct": false },
+        { "text": "(B) BACD", "correct": false },
+        { "text": "(C) ABDC", "correct": true },
+        { "text": "(D) BCAD", "correct": false }
+      ],
+      "explanation": "A starts with the main idea. B adds details. D shows the overall result. C explains the immediate benefit, which comes just before the final result. Sequence is ABDC.[cite: 1]"
+    },
+    {
+      "text": "Q.41 Select the part that contains the error from the given options:<br>Have you saw / my iPad / anywhere?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Have you saw", "correct": true },
+        { "text": "(B) anywhere", "correct": false },
+        { "text": "(C) No error", "correct": false },
+        { "text": "(D) my iPad", "correct": false }
+      ],
+      "explanation": "In the present perfect tense, the verb is used in the third form (V3). We need to use 'Have you seen'.[cite: 1]"
+    },
+    {
+      "text": "Q.42 Select the most appropriate option that can substitute the underlined segment:<br>The teacher asked the students <u>that why were they late</u>.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) why they were late", "correct": true },
+        { "text": "(B) No substitution required", "correct": false },
+        { "text": "(C) that why they were late", "correct": false },
+        { "text": "(D) why were they late", "correct": false }
+      ],
+      "explanation": "After reporting verbs like asked, we do not use 'that' before an interrogative word. The sentence order should be subject + verb.[cite: 1]"
+    },
+    {
+      "text": "Q.43 Select the most appropriate option to fill in the blank.<br>The children cooked the entire meal ______ without any assistance.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) himself", "correct": false },
+        { "text": "(B) themselves", "correct": true },
+        { "text": "(C) ourselves", "correct": false },
+        { "text": "(D) herself", "correct": false }
+      ],
+      "explanation": "The subject 'The children' is plural, so we must use the plural reflexive pronoun 'themselves'.[cite: 1]"
+    },
+    {
+      "text": "Q.44 Select the correct indirect form of the given sentence:<br>She said, \"What a beautiful painting it is!\"",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        {
+          "text": "(A) She said that it was a beautiful painting.",
+          "correct": false
+        },
+        {
+          "text": "(B) She exclaimed with joy that it was a very beautiful painting.",
+          "correct": true
+        },
+        {
+          "text": "(C) She asked what a beautiful painting it was.",
+          "correct": false
+        },
+        {
+          "text": "(D) She told that it is a beautiful painting.",
+          "correct": false
+        }
+      ],
+      "explanation": "An exclamatory sentence is changed using words like 'exclaimed with joy/surprise'. 'Is' changes into 'was'.[cite: 1]"
+    },
+    {
+      "text": "Q.45 Select the correct direct form of the given sentence:<br>She asked me if I had seen her notebook.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        {
+          "text": "(A) She said to me, \"Did you see my notebook?\"",
+          "correct": false
+        },
+        {
+          "text": "(B) She asked me, \"Have you seen my notebook?\"",
+          "correct": true
+        },
+        {
+          "text": "(C) She said to me, \"Had I seen her notebook?\"",
+          "correct": false
+        },
+        {
+          "text": "(D) She asked me, \"Have I seen your notebook?\"",
+          "correct": false
+        }
+      ],
+      "explanation": "In direct speech, 'if' is removed and the sentence is changed into a question form. 'I had seen' changes into 'Have you seen'.[cite: 1]"
+    },
+    {
+      "text": "<div style='background: #f8fafc; padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #e2e8f0; font-size: 1rem; font-weight: normal;'><strong>Read the passage and answer the following questions:</strong><br><br><em>A young scholar travelled to an ancient town to study old manuscripts. He (P) ______ many days in the local library, carefully reading historical records. One evening, the librarian (Q) ______ him a rare book that had not been opened for years. The scholar felt deeply (R) ______ by the trust shown to him. He handled the book with great care, (S) ______ it was extremely fragile and valuable. He promised (T) ______ return it safely the next day.</em></div>Q.46 Select the most appropriate option to fill in blank P.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) spends", "correct": false },
+        { "text": "(B) spent", "correct": true },
+        { "text": "(C) spending", "correct": false },
+        { "text": "(D) spend", "correct": false }
+      ],
+      "explanation": "The passage is in simple past tense, so the correct verb form is 'spent'.[cite: 1]"
+    },
+    {
+      "text": "<div style='background: #f8fafc; padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #e2e8f0; font-size: 1rem; font-weight: normal;'><strong>Read the passage and answer the following questions:</strong><br><br><em>A young scholar travelled to an ancient town to study old manuscripts. He (P) ______ many days in the local library, carefully reading historical records. One evening, the librarian (Q) ______ him a rare book that had not been opened for years. The scholar felt deeply (R) ______ by the trust shown to him. He handled the book with great care, (S) ______ it was extremely fragile and valuable. He promised (T) ______ return it safely the next day.</em></div>Q.47 Select the most appropriate option to fill in blank Q.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) offered", "correct": true },
+        { "text": "(B) demanded", "correct": false },
+        { "text": "(C) refused", "correct": false },
+        { "text": "(D) had", "correct": false }
+      ],
+      "explanation": "The librarian gave the scholar a book, so 'offered' fits the context perfectly.[cite: 1]"
+    },
+    {
+      "text": "<div style='background: #f8fafc; padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #e2e8f0; font-size: 1rem; font-weight: normal;'><strong>Read the passage and answer the following questions:</strong><br><br><em>A young scholar travelled to an ancient town to study old manuscripts. He (P) ______ many days in the local library, carefully reading historical records. One evening, the librarian (Q) ______ him a rare book that had not been opened for years. The scholar felt deeply (R) ______ by the trust shown to him. He handled the book with great care, (S) ______ it was extremely fragile and valuable. He promised (T) ______ return it safely the next day.</em></div>Q.48 Select the most appropriate option to fill in blank R.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) angry", "correct": false },
+        { "text": "(B) honored", "correct": true },
+        { "text": "(C) confused", "correct": false },
+        { "text": "(D) careless", "correct": false }
+      ],
+      "explanation": "Being trusted with a rare book makes the scholar feel honored.[cite: 1]"
+    },
+    {
+      "text": "<div style='background: #f8fafc; padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #e2e8f0; font-size: 1rem; font-weight: normal;'><strong>Read the passage and answer the following questions:</strong><br><br><em>A young scholar travelled to an ancient town to study old manuscripts. He (P) ______ many days in the local library, carefully reading historical records. One evening, the librarian (Q) ______ him a rare book that had not been opened for years. The scholar felt deeply (R) ______ by the trust shown to him. He handled the book with great care, (S) ______ it was extremely fragile and valuable. He promised (T) ______ return it safely the next day.</em></div>Q.49 Select the most appropriate option to fill in blank S.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) because", "correct": true },
+        { "text": "(B) but", "correct": false },
+        { "text": "(C) unless", "correct": false },
+        { "text": "(D) so", "correct": false }
+      ],
+      "explanation": "The sentence gives a reason for handling the book carefully. The correct connector is 'because'.[cite: 1]"
+    },
+    {
+      "text": "<div style='background: #f8fafc; padding: 15px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #e2e8f0; font-size: 1rem; font-weight: normal;'><strong>Read the passage and answer the following questions:</strong><br><br><em>A young scholar travelled to an ancient town to study old manuscripts. He (P) ______ many days in the local library, carefully reading historical records. One evening, the librarian (Q) ______ him a rare book that had not been opened for years. The scholar felt deeply (R) ______ by the trust shown to him. He handled the book with great care, (S) ______ it was extremely fragile and valuable. He promised (T) ______ return it safely the next day.</em></div>Q.50 Select the most appropriate option to fill in blank T.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) that", "correct": false },
+        { "text": "(B) for", "correct": false },
+        { "text": "(C) to", "correct": true },
+        { "text": "(D) with", "correct": false }
+      ],
+      "explanation": "The correct verb structure is 'promise to' + base verb. So, 'to return' is correct.[cite: 1]"
+    }
+  ]
+}

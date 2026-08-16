@@ -1,0 +1,305 @@
+{
+  "title": "Quantitative Aptitude",
+  "questions": [
+    {
+      "text": "Q.51 Solve the following equation:<div class='math-line'>&radic;(13<sup>2</sup> + 28 &divide; 4 &minus; (3)<sup>3</sup> + 107) = (?)<sup>2</sup></div>",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 2", "correct": false },
+        { "text": "(B) 16", "correct": false },
+        { "text": "(C) 256", "correct": false },
+        { "text": "(D) 4", "correct": true }
+      ],
+      "explanation": "?<sup>2</sup> = &radic;(169 + 7 - 27 + 107)<br>?<sup>2</sup> = &radic;256 = 16<br>? = 4"
+    },
+    {
+      "text": "Q.52 The sum of 7/4 and its reciprocal is:",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 1", "correct": false },
+        { "text": "(B) 2 6/11", "correct": false },
+        { "text": "(C) 2 9/28", "correct": true },
+        { "text": "(D) 2 9/14", "correct": false }
+      ],
+      "explanation": "Sum = 7/4 + 4/7 = (49+16)/28 = 65/28 = 2 9/28.[cite: 1]"
+    },
+    {
+      "text": "Q.53 A sum of money, invested at 12% simple interest p.a. for 3 years, yields the same interest as another sum, invested at 9% simple interest p.a. for 5 years. What is the ratio of two sums invested?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 5 : 3", "correct": false },
+        { "text": "(B) 4 : 3", "correct": false },
+        { "text": "(C) 5 : 4", "correct": true },
+        { "text": "(D) 6 : 5", "correct": false }
+      ],
+      "explanation": "(P1 × 12 × 3) / 100 = (P2 × 9 × 5) / 100. Ratio P1:P2 = 5:4.[cite: 1]"
+    },
+    {
+      "text": "Q.54 The HCF of 136 and 204 is 68. What is the LCM of the two numbers?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 408", "correct": true },
+        { "text": "(B) 544", "correct": false },
+        { "text": "(C) 612", "correct": false },
+        { "text": "(D) 816", "correct": false }
+      ],
+      "explanation": "Product of numbers = HCF × LCM. 136 × 204 = 68 × x, so x = 408.[cite: 1]"
+    },
+    {
+      "text": "Q.55 15% of 'x' is equal to 75% of 'y'. What is the value of 'x' if 'y' = 1280?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 3200", "correct": false },
+        { "text": "(B) 7200", "correct": false },
+        { "text": "(C) 6000", "correct": false },
+        { "text": "(D) 6400", "correct": true }
+      ],
+      "explanation": "x × 15 = 75 × 1280. x = 6400.[cite: 1]"
+    },
+    {
+      "text": "Q.56 A vertical pole, 25 m long, casts a shadow 5 m long. At the same time, a building casts a shadow 9 m long. What is the height of the building?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 36 m", "correct": false },
+        { "text": "(B) 45 m", "correct": true },
+        { "text": "(C) 54 m", "correct": false },
+        { "text": "(D) 40 m", "correct": false }
+      ],
+      "explanation": "Ratio of height to shadow is constant. 25:5 = X:9. X = 45m.[cite: 1]"
+    },
+    {
+      "text": "Q.57 A and B can do a piece of work in 40 days. They work together for 8 days and then A quits. B finishes in 36 more days. In how many days can B do the work alone?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 45", "correct": true },
+        { "text": "(B) 52", "correct": false },
+        { "text": "(C) 60", "correct": false },
+        { "text": "(D) 36", "correct": false }
+      ],
+      "explanation": "(A+B) 8 days work = 8/40 = 1/5. Remaining = 4/5. B does 4/5 work in 36 days. B completes work in 36/(4/5) = 45 days.[cite: 1]"
+    },
+    {
+      "text": "Q.58 If a number is multiplied by 25% of itself, it gives a number which is 200% more than the number, then 25% of the number is:",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 6", "correct": false },
+        { "text": "(B) 5", "correct": false },
+        { "text": "(C) 4", "correct": false },
+        { "text": "(D) 3", "correct": true }
+      ],
+      "explanation": "x * (25/100 * x) = x + 2x. x²/4 = 3x, x = 12. 25% of 12 = 3.[cite: 1]"
+    },
+    {
+      "text": "Q.59 What is the value of:<div class='math-line'>1 &minus; <span class='frac'><span class='top'>b</span><span class='bottom'>1 &minus; <span class='frac'><span class='top'>1</span><span class='bottom'>1 + <span class='frac'><span class='top'>b</span><span class='bottom'>1 &minus; b</span></span></span></span></span></span></div>?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) (1-b)", "correct": false },
+        { "text": "(B) 1", "correct": false },
+        { "text": "(C) b", "correct": false },
+        { "text": "(D) 0", "correct": true }
+      ],
+      "explanation": "Solving from the bottom up, the fraction ultimately simplifies down to 1. Therefore, 1 &minus; 1 = 0."
+    },
+    {
+      "text": "Q.60 In what ratio a shopkeeper mixes two varieties costing Rs 60 and Rs 65 per kg so that selling the mixture at Rs 68.20 gives a 10% gain?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 3 : 2", "correct": true },
+        { "text": "(B) 3 : 4", "correct": false },
+        { "text": "(C) 3 : 5", "correct": false },
+        { "text": "(D) 4 : 5", "correct": false }
+      ],
+      "explanation": "Real price = 68.2 * 100/110 = 62. Using alligation: (65-62):(62-60) = 3:2.[cite: 1]"
+    },
+    {
+      "text": "Q.61 A boatman rows 2 km in 20 mins against stream and returns in 15 mins. Speed of boat in still water?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 10 km/hr", "correct": false },
+        { "text": "(B) 8 km/hr", "correct": false },
+        { "text": "(C) 7 km/hr", "correct": true },
+        { "text": "(D) 4 km/hr", "correct": false }
+      ],
+      "explanation": "x-y = 2/(20/60) = 6. x+y = 2/(15/60) = 8. Adding equations gives 2x=14, x=7 km/hr.[cite: 1]"
+    },
+    {
+      "text": "Q.62 A pipe fills a tank in p hours and another empties it in q hours (p < q). If both are open, in how many hours is it filled?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) (p-q)", "correct": false },
+        { "text": "(B) (q-p)", "correct": false },
+        { "text": "(C) (pq/(p-q))", "correct": false },
+        { "text": "(D) (pq/(q-p))", "correct": true }
+      ],
+      "explanation": "Net rate = (1/p) - (1/q) = (q-p)/pq. Time = pq/(q-p).[cite: 1]"
+    },
+    {
+      "text": "Q.63 An article is sold at Rs.11025 on giving discounts of 12.5% and 10%. Find the marked price.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Rs. 12000", "correct": false },
+        { "text": "(B) Rs. 14000", "correct": true },
+        { "text": "(C) Rs. 16000", "correct": false },
+        { "text": "(D) Rs. 19070", "correct": false }
+      ],
+      "explanation": "11025 = MP * 175/200 * 9/10. MP = 14000.[cite: 1]"
+    },
+    {
+      "text": "Q.64 Average expenditure for 7 months is 3389.4 and next 5 months is 3621. Annual savings is 6169.2. Monthly salary?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) Rs. 4000", "correct": true },
+        { "text": "(B) Rs. 6000", "correct": false },
+        { "text": "(C) Rs. 2000", "correct": false },
+        { "text": "(D) Rs. 4800", "correct": false }
+      ],
+      "explanation": "(7x3389.4 + 5x3621 + 6169.2) / 12 = 48000 / 12 = 4000.[cite: 1]"
+    },
+    {
+      "text": "Q.65 Sum of twice first number and thrice second is 36. Thrice first and twice second is 39. Greater number?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 6", "correct": false },
+        { "text": "(B) 5", "correct": false },
+        { "text": "(C) 7", "correct": false },
+        { "text": "(D) 9", "correct": true }
+      ],
+      "explanation": "2x+3y=36; 3x+2y=39. Solving gives x=9, y=6. Greater is 9.[cite: 1]"
+    },
+    {
+      "text": "Q.66 In triangle, ∠BAD=30°, ∠DBC=60°. AB=18. BC=?<br><br> <img src='math_q66.png' alt='Question 66 Figure' style='max-width: 100%; border-radius: 8px;'>",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 4.5", "correct": true },
+        { "text": "(B) 6", "correct": false },
+        { "text": "(C) 7.5", "correct": false },
+        { "text": "(D) 9", "correct": false }
+      ],
+      "explanation": "Using trigonometric ratios in right triangles gives BD=9, BC=4.5.[cite: 1]"
+    },
+    {
+      "text": "Q.67 Which number has an irrational square root?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 8649", "correct": false },
+        { "text": "(B) 7056", "correct": false },
+        { "text": "(C) 7552", "correct": true },
+        { "text": "(D) 8281", "correct": false }
+      ],
+      "explanation": "7552 is not a perfect square, thus has an irrational square root.[cite: 1]"
+    },
+    {
+      "text": "Q.68 Ages of A and B five years ago were 31 and 45. Ratio after n years is 3:4. Value of n?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 4", "correct": false },
+        { "text": "(B) 7", "correct": false },
+        { "text": "(C) 6", "correct": true },
+        { "text": "(D) 3", "correct": false }
+      ],
+      "explanation": "(31+5+n)/(45+5+n) = 3/4. n=6.[cite: 1]"
+    },
+    {
+      "text": "Q.69 If x^(1/3) = 11, what is x² - 331x?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 1331331", "correct": false },
+        { "text": "(B) 1334331", "correct": false },
+        { "text": "(C) 1331000", "correct": true },
+        { "text": "(D) 1330030", "correct": false }
+      ],
+      "explanation": "x = 11³ = 1331. x² - 331x = 1331(1331-331) = 1331000.[cite: 1]"
+    },
+    {
+      "text": "Q.70 If <span class='frac'><span class='top'>p</span><span class='bottom'>q</span></span> = <span class='frac'><span class='top'>4</span><span class='bottom'>5</span></span> and <span class='frac'><span class='top'>q</span><span class='bottom'>r</span></span> = <span class='frac'><span class='top'>15</span><span class='bottom'>16</span></span>, then find the value of the ratio:<div class='math-line'>4(18r<sup>2</sup> &minus; 7p<sup>2</sup>) : (45r<sup>2</sup> + 20p<sup>2</sup>)</div>",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) <span class='frac'><span class='top'>1</span><span class='bottom'>4</span></span>", "correct": false },
+        { "text": "(B) 1", "correct": true },
+        { "text": "(C) <span class='frac'><span class='top'>3</span><span class='bottom'>4</span></span>", "correct": false },
+        { "text": "(D) 3", "correct": false }
+      ],
+      "explanation": "Substitute relations to find the value reduces mathematically to exactly 1.[cite: 1]"
+    },
+    {
+      "text": "Q.71 If A:B = 2:3, B:C = 6:11, C:B:A = ?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 11:6:2", "correct": false },
+        { "text": "(B) 11:3:2", "correct": false },
+        { "text": "(C) 22:6:4", "correct": false },
+        { "text": "(D) 11:6:4", "correct": true }
+      ],
+      "explanation": "A:B=4:6, B:C=6:11. So C:B:A = 11:6:4.[cite: 1]"
+    },
+    {
+      "text": "Q.72 <div style='margin-bottom: 20px;'><strong>Study the following table and answer the questions.</strong><br>The table shows the number of candidates who passed and failed in an examination from different schools.<table style='width: 100%; border-collapse: collapse; margin-top: 15px; text-align: center; border: 2px solid #cbd5e1;'><tr style='background-color: #f1f5f9;'><th style='border: 1px solid #cbd5e1; padding: 10px;'>School</th><th style='border: 1px solid #cbd5e1; padding: 10px;'>Passed</th><th style='border: 1px solid #cbd5e1; padding: 10px;'>Failed</th></tr><tr><td style='border: 1px solid #cbd5e1; padding: 8px;'>A</td><td style='border: 1px solid #cbd5e1; padding: 8px;'>480</td><td style='border: 1px solid #cbd5e1; padding: 8px;'>120</td></tr><tr><td style='border: 1px solid #cbd5e1; padding: 8px;'>B</td><td style='border: 1px solid #cbd5e1; padding: 8px;'>560</td><td style='border: 1px solid #cbd5e1; padding: 8px;'>140</td></tr><tr><td style='border: 1px solid #cbd5e1; padding: 8px;'>C</td><td style='border: 1px solid #cbd5e1; padding: 8px;'>700</td><td style='border: 1px solid #cbd5e1; padding: 8px;'>180</td></tr><tr><td style='border: 1px solid #cbd5e1; padding: 8px;'>D</td><td style='border: 1px solid #cbd5e1; padding: 8px;'>640</td><td style='border: 1px solid #cbd5e1; padding: 8px;'>160</td></tr><tr><td style='border: 1px solid #cbd5e1; padding: 8px;'>E</td><td style='border: 1px solid #cbd5e1; padding: 8px;'>800</td><td style='border: 1px solid #cbd5e1; padding: 8px;'>200</td></tr></table></div>Q.72 The number of candidates who passed from School C is what percent more than the number of candidates who failed from School B?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 300%", "correct": false },
+        { "text": "(B) 350%", "correct": false },
+        { "text": "(C) 400%", "correct": true },
+        { "text": "(D) 450%", "correct": false }
+      ],
+      "explanation": "(700 - 140)/140 * 100 = 400%.[cite: 1]"
+    },
+    {
+      "text": "Q.73 <div style='margin-bottom: 20px;'><strong>Study the following table and answer the questions.</strong><br>The table shows the number of candidates who passed and failed in an examination from different schools.<table style='width: 100%; border-collapse: collapse; margin-top: 15px; text-align: center; border: 2px solid #cbd5e1;'><tr style='background-color: #f1f5f9;'><th style='border: 1px solid #cbd5e1; padding: 10px;'>School</th><th style='border: 1px solid #cbd5e1; padding: 10px;'>Passed</th><th style='border: 1px solid #cbd5e1; padding: 10px;'>Failed</th></tr><tr><td style='border: 1px solid #cbd5e1; padding: 8px;'>A</td><td style='border: 1px solid #cbd5e1; padding: 8px;'>480</td><td style='border: 1px solid #cbd5e1; padding: 8px;'>120</td></tr><tr><td style='border: 1px solid #cbd5e1; padding: 8px;'>B</td><td style='border: 1px solid #cbd5e1; padding: 8px;'>560</td><td style='border: 1px solid #cbd5e1; padding: 8px;'>140</td></tr><tr><td style='border: 1px solid #cbd5e1; padding: 8px;'>C</td><td style='border: 1px solid #cbd5e1; padding: 8px;'>700</td><td style='border: 1px solid #cbd5e1; padding: 8px;'>180</td></tr><tr><td style='border: 1px solid #cbd5e1; padding: 8px;'>D</td><td style='border: 1px solid #cbd5e1; padding: 8px;'>640</td><td style='border: 1px solid #cbd5e1; padding: 8px;'>160</td></tr><tr><td style='border: 1px solid #cbd5e1; padding: 8px;'>E</td><td style='border: 1px solid #cbd5e1; padding: 8px;'>800</td><td style='border: 1px solid #cbd5e1; padding: 8px;'>200</td></tr></table></div>Q.73 The total number of candidates (passed + failed) from Schools A and D together is approximately what percent of the total number of candidates from Schools C and E together?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 93%", "correct": true },
+        { "text": "(B) 67%", "correct": false },
+        { "text": "(C) 74%", "correct": false },
+        { "text": "(D) 47%", "correct": false }
+      ],
+      "explanation": "A+D = 1400. C+E = 1500. 1400/1500 * 100 = 93.3%.[cite: 1]"
+    },
+    {
+      "text": "Q.74 12cos²x - 8sin²x = -3. Find x.",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 30°", "correct": false },
+        { "text": "(B) 60°", "correct": true },
+        { "text": "(C) 45°", "correct": false },
+        { "text": "(D) 90°", "correct": false }
+      ],
+      "explanation": "Simplifies to 20sin²x = 15, sin x = √3/2, so x=60°.[cite: 1]"
+    },
+    {
+      "text": "Q.75 Arrangements of PLANNING?",
+      "type": "radio",
+      "instruction": "Select the single correct option.",
+      "options": [
+        { "text": "(A) 40320", "correct": false },
+        { "text": "(B) 6720", "correct": true },
+        { "text": "(C) 3360", "correct": false },
+        { "text": "(D) 20160", "correct": false }
+      ],
+      "explanation": "8 letters with 3 'N's. 8! / 3! = 6720.[cite: 1]"
+    }
+  ]
+}

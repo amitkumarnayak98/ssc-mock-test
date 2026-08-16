@@ -1,0 +1,62 @@
+<div class="layout-wrapper">
+  <div class="card login-card">
+    <div class="header-content">
+      <h2>SSC Mock Portal</h2>
+      <!-- Text changes based on the mode -->
+      <p>
+        {{
+          isLoginMode
+            ? 'Please sign in to access your dashboard.'
+            : 'Create a new account to get started.'
+        }}
+      </p>
+    </div>
+
+    <div class="form-container">
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" [(ngModel)]="email" placeholder="Enter your email" />
+      </div>
+
+      <div class="form-group">
+        <label>Password</label>
+        <input
+          type="password"
+          [(ngModel)]="password"
+          placeholder="Enter your password"
+          (keyup.enter)="submitForm()"
+        />
+      </div>
+
+      <!-- Server Status Indicator -->
+      <div
+        style="text-align: center; margin-bottom: 15px; font-weight: bold"
+        [style.color]="isServerAwake ? 'var(--success)' : 'var(--text-muted)'"
+      >
+        <i class="fas" [ngClass]="isServerAwake ? 'fa-check-circle' : 'fa-spinner fa-spin'"></i>
+        {{ serverStatusMessage }}
+      </div>
+
+      <!-- Button text changes automatically -->
+      <button
+        class="primary-btn start-btn"
+        (click)="submitForm()"
+        [disabled]="!isServerAwake"
+        [style.opacity]="!isServerAwake ? '0.5' : '1'"
+      >
+        >
+        {{ isLoginMode ? 'Sign In' : 'Sign Up' }}
+      </button>
+
+      <!-- Toggle Link at the bottom -->
+      <div class="toggle-text">
+        <p *ngIf="isLoginMode">
+          Don't have an account? <span (click)="toggleMode()">Sign Up</span>
+        </p>
+        <p *ngIf="!isLoginMode">
+          Already have an account? <span (click)="toggleMode()">Sign In</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>

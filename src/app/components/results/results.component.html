@@ -1,0 +1,42 @@
+<div class="home-screen" style="max-width: 800px; margin: 40px auto">
+  <div class="header-actions">
+    <button class="logout-btn" (click)="logout()">
+      <i class="fas fa-sign-out-alt"></i> Logout
+    </button>
+  </div>
+  <h1>Exam Complete!</h1>
+  <p>Here is your comprehensive breakdown.</p>
+  <!-- Add this somewhere near the top of your layout wrapper or card -->
+  <table class="results-table">
+    <thead>
+      <tr>
+        <th>Section</th>
+        <th>Attempted</th>
+        <th>Correct</th>
+        <th>Wrong</th>
+        <th>Score</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let res of sectionResults">
+        <td>
+          <strong>{{ res.title }}</strong>
+        </td>
+        <td>{{ res.attempted }} / {{ res.total }}</td>
+        <td style="color: var(--success); font-weight: bold">{{ res.correct }}</td>
+        <td style="color: var(--error); font-weight: bold">{{ res.wrong }}</td>
+        <td>{{ res.score }}%</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div style="font-size: 1.8rem; font-weight: bold; margin-bottom: 30px; color: var(--primary)">
+    Total Final Score: <span>{{ grandTotalScore }}</span
+    >%
+  </div>
+
+  <div style="display: flex; gap: 15px; width: 100%">
+    <button class="btn btn-nav" (click)="reviewAnswers()">Review Answers</button>
+    <button class="btn" (click)="returnHome()">Return Home</button>
+  </div>
+</div>

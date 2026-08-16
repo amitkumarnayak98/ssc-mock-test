@@ -10,6 +10,9 @@
 /node_modules
 npm-debug.log
 yarn-error.log
+backend/node_modules
+backend/serviceAccountKey.json
+backend/.env
 
 # IDEs and editors
 .idea/
