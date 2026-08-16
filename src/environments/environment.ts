@@ -13,7 +13,8 @@
 
 export const environment = {
   production: false,
-  apiUrl: 'http://localhost:3000/api', // We will build this BFF next!
+  apiUrl: 'https://ssc-mock-bff.onrender.com/api',
+  // apiUrl: 'http://localhost:3000/api', // We will build this BFF next!
   firebaseConfig: {
     apiKey: 'AIzaSyCZku9wdH2evoMTlTNQtDM58vdMyfQtz7M',
     authDomain: 'ssc-mock-portal.firebaseapp.com',

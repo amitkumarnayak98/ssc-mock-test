@@ -140,7 +140,6 @@
 //   console.log(`🚀 BFF Server running on http://localhost:${PORT}`);
 // });
 
-
 // const express = require('express');
 // const cors = require('cors');
 // const cookieParser = require('cookie-parser');
@@ -174,12 +173,10 @@
 // app.use(express.json());
 // app.use(cookieParser());
 
-
 // // --- STATUS ROUTE ---
 // app.get('/api/status', (req, res) => {
 //   res.json({ status: 'success', message: 'BFF Server is running securely with the Modern API!' });
 // });
-
 
 // // --- SECURE AUTHENTICATION ROUTES ---
 // app.post('/api/login', async (req, res) => {
@@ -189,7 +186,7 @@
 //   try {
 //     const sessionCookie = await auth.createSessionCookie(idToken, { expiresIn });
 //     const options = { maxAge: expiresIn, httpOnly: true, secure: false, path: '/' };
-    
+
 //     res.cookie('session', sessionCookie, options);
 //     res.json({ status: 'success', message: 'Secure session established' });
 //   } catch (error) {
@@ -203,19 +200,17 @@
 //   res.json({ status: 'success', message: 'Logged out successfully' });
 // });
 
-
 // // --- SECURITY MIDDLEWARE ---
 // const checkAuth = async (req, res, next) => {
 //   const sessionCookie = req.cookies.session || '';
 //   try {
 //     const decodedClaims = await auth.verifySessionCookie(sessionCookie, true);
 //     req.user = decodedClaims;
-//     next(); 
+//     next();
 //   } catch (error) {
 //     res.status(401).send('Unauthorized. Please log in again.');
 //   }
 // };
-
 
 // // --- ADMIN DASHBOARD ROUTES ---
 // app.get('/api/metadata', checkAuth, async (req, res) => {
@@ -246,7 +241,6 @@
 //   }
 // });
 
-
 // // --- STUDENT EXAM ROUTES ---
 // app.get('/api/exam-set/:setId', checkAuth, async (req, res) => {
 //   try {
@@ -257,7 +251,7 @@
 //       db.ref(`maths${setId}`).once('value'),
 //       db.ref(`general_studies${setId}`).once('value')
 //     ]);
-    
+
 //     res.json({
 //       reasoning: reasoning.val(),
 //       english: english.val(),
@@ -269,12 +263,10 @@
 //   }
 // });
 
-
 // // --- START THE SERVER ---
 // app.listen(PORT, () => {
 //   console.log(`🚀 BFF Server running on http://localhost:${PORT}`);
 // });
-
 
 const express = require('express');
 const cors = require('cors');
@@ -289,10 +281,16 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 // Middleware Setup
-app.use(cors({
-  origin: 'http://localhost:4200', 
-  credentials: true                
-}));
+app.use(
+  cors({
+    origin: [
+      'http://localhost:4200',
+      'https://amitkumarnayak98.github.io', // Notice there is no trailing slash here!
+    ],
+    // origin: 'http://localhost:4200',
+    credentials: true,
+  }),
+);
 app.use(express.json());
 app.use(cookieParser());
 
